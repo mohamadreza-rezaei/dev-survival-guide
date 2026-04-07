@@ -1,93 +1,170 @@
-# Dev Survival Guide
+# راهنمای توسعه‌دهندگان در زمان قطعی نت جهانی 🌐
 
+---
 
+## 📋 فهرست مطالب
 
-## Getting started
+- [مقدمه](#-مقدمه)
+- [موتورهای جستجو](#-موتورهای-جستجو)
+- [هوش مصنوعی](#-هوش-مصنوعی)
+- [گیت‌لب داخلی](#-گیت‌لب-داخلی)
+- [سایت‌های پرکاربرد](#-سایت‌های-پرکاربرد)
+- [میرور‌ها](#-میرور‌ها)
+- [DNS و تنظیمات](#-dns-و-تنظیمات)
+- [داکیومنت‌های آفلاین](#-داکیومنت‌های-آفلاین)
+- [هوش مصنوعی لوکال](#-هوش-مصنوعی-لوکال)
+- [شبکه‌های اجتماعی](#-شبکه‌های-اجتماعی)
+- [آموزش‌ها و راهنماها](#-آموزش‌ها-و-راهنماها)
+- [سرگرمی](#-سرگرمی)
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+---
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## 🌍 مقدمه
 
-## Add your files
+در زمان قطعی اینترنت جهانی و تبدیل شدن آن به اینترانت داخلی، دسترسی به سرویس‌ها و ابزارهای مورد نیاز توسعه‌دهندگان محدود می‌شود. این راهنما شامل لینک‌های جایگزین و سرویس‌های داخلی است که در این شرایط می‌توانند کمک‌کننده باشند.
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+> ⭐ = پیشنهادی از طرف تیم توسعه
 
-```
-cd existing_repo
-git remote add origin https://hamgit.ir/mohamadreza_rezaei/dev-survival-guide.git
-git branch -M main
-git push -uf origin main
-```
+---
 
-## Integrate with your tools
+## 🔍 موتورهای جستجو
 
-- [ ] [Set up project integrations](https://hamgit.ir/mohamadreza_rezaei/dev-survival-guide/-/settings/integrations)
+| لینک | توضیحات |
+|------|---------|
+| [search.bertina.ir](https://search.bertina.ir/) ⭐ | موتور جستجوی داخلی |
+| [gerdoo.me](https://gerdoo.me/) | موتور جستجوی فارسی |
+| [zarebin.ir](https://zarebin.ir/) | موتور جستجوی زربین |
 
-## Collaborate with your team
+---
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+## 🤖 هوش مصنوعی
 
-## Test and Deploy
+### آنلاین
 
-Use the built-in continuous integration in GitLab.
+| لینک | توضیحات |
+|------|---------|
+| [chat.boofai.com](https://chat.boofai.com/) ⭐ | هوش مصنوعی فارسی |
+| [llm.bertina.ir](https://llm.bertina.ir/) | هوش مصنوعی برتینا |
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+### لوکال (آفلاین)
 
-***
+| لینک | توضیحات |
+|------|---------|
+| [LM Studio](https://git.ir/article/lmstudio-setup/) ⭐ | اجرای مدل‌های LLM روی سیستم محلی |
+| [Ollama](https://git.ir/article/ollama-setup/) | اجرای مدل‌های متن‌باز به صورت لوکال |
+| [ComfyUI](https://git.ir/article/comfyui-offline/) | هوش مصنوعی تولید تصویر (آفلاین) |
 
-# Editing this README
+---
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## 📦 گیت‌لب داخلی
 
-## Suggestions for a good README
+| لینک | توضیحات |
+|------|---------|
+| [hamgit.ir](https://hamgit.ir/) ⭐ | گیت‌لب داخلی هم‌گیت |
+| [gitlab.chabokan.net](https://gitlab.chabokan.net) | گیت‌لب چابکان |
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+---
 
-## Name
-Choose a self-explaining name for your project.
+## 🌐 سایت‌های پرکاربرد
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+| لینک | توضیحات |
+|------|---------|
+| [iran.chabokan.net](https://iran.chabokan.net/) ⭐ | مجموعه سرویس‌های داخلی چابکان |
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+---
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+## 💾 میرور‌ها
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+| لینک | توضیحات |
+|------|---------|
+| [thealibigdeli.ir/mirrors](https://thealibigdeli.ir/mirrors) ⭐ | میرور لینوکس و نرم‌افزارها |
+| [runflare.com/mirrors](https://runflare.com/mirrors/) | میرور‌های نرم‌افزاری |
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+---
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## 🔧 DNS و تنظیمات
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+| لینک | توضیحات |
+|------|---------|
+| [thealibigdeli.ir/dns-servers](https://thealibigdeli.ir/dns-servers) | سرورهای DNS داخلی |
+| [thealibigdeli.ir/alternative-services-and-solutions](https://thealibigdeli.ir/alternative-services-and-solutions) | سرویس‌ها و راه‌حل‌های جایگزین |
+| [thealibigdeli.ir/software-bank](https://thealibigdeli.ir/software-bank) | بانک نرم‌افزار |
+| [thealibigdeli.ir/os-bank](https://thealibigdeli.ir/os-bank) | بانک سیستم‌عامل‌ها |
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+---
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## 📚 داکیومنت‌های آفلاین
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+| لینک | توضیحات |
+|------|---------|
+| [thealibigdeli.ir/official-docs](https://thealibigdeli.ir/official-docs/) ⭐ | مستندات رسمی |
+| [git.ir/article/offline-docs](https://git.ir/article/offline-docs/) ⭐ | مستندات آفلاین |
+| [git.ir/article/w3schools-docs](https://git.ir/article/w3schools-docs/) | مستندات W3Schools |
+| [git.ir/article/numpy-docs](https://git.ir/article/numpy-docs/) | مستندات NumPy |
+| [git.ir/article/django-docs](https://git.ir/article/django-docs/) | مستندات Django |
+| [git.ir/article/python-docs](https://git.ir/article/python-docs/) | مستندات Python |
+| [docs.parchlinux.com](https://docs.parchlinux.com/) | مستندات Parch Linux |
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+---
 
-## License
-For open source projects, say how it is licensed.
+## 🛠️ ابزارهای توسعه
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+| لینک | توضیحات |
+|------|---------|
+| [thealibigdeli.ir/vscode-extensions](https://thealibigdeli.ir/vscode-extensions) | افزونه‌های VSCode |
+| [thealibigdeli.ir/ubuntu-solutions](https://thealibigdeli.ir/ubuntu-solutions) | راه‌حل‌های اوبونتو |
+
+---
+
+## 📖 آموزش‌ها و راهنماها
+
+| لینک | توضیحات |
+|------|---------|
+| [میرور Ubuntu](https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-mirror-%D9%87%D8%A7%DB%8C-ubuntu-%D8%A8%D8%A7-%D8%A2%D8%AF%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C/) | راهنمای میرور Ubuntu |
+| [میرور PyPI](https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-pypi-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA-%D9%88-%D8%AC%D9%88%DB%8C-%D9%BE%DA%A9%DB%8C%D8%AC-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86/) | راهنمای میرور PyPI |
+| [ابزارهای توصیه شده](https://thealibigdeli.ir/blog/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA/) | ابزارهای جایگزین |
+| [کاربرد DNS](https://thealibigdeli.ir/blog/%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-dns-%D8%AF%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%B4%D8%A8%DA%A9%D9%87-%D9%88-%DA%AF%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D9%87%D8%A7/) | راهنمای DNS |
+
+---
+
+## 👥 شبکه‌های اجتماعی
+
+| لینک | توضیحات |
+|------|---------|
+| [wisgoon.com](https://wisgoon.com/) ⭐ | شبکه اجتماعی ویسگون |
+| [rubika.ir](https://m.rubika.ir/) | پیام‌رسان روبیکا |
+| [web.bale.ai](https://web.bale.ai) | پیام‌رسان بله |
+
+---
+
+## 🎮 سرگرمی
+
+### موسیقی
+
+| لینک | توضیحات |
+|------|---------|
+| [ememay.ir - بهترین آهنگ‌ها](https://ememay.ir/blog-tag/best-songs/) | مجموعه آهنگ‌های برتر |
+
+### بازی
+
+| لینک | توضیحات |
+|------|---------|
+| [downloadha.com - بازی AAA](https://www.downloadha.com/tag/%D8%A8%D8%A7%D8%B2%DB%8C-aaa/) | دانلود بازی‌های AAA |
+
+---
+
+## 🤝 مشارکت
+
+اگر منبع یا لینک مفید دیگری می‌شناسید، لطفاً از طریق Pull Request یا Issue اطلاع دهید.
+
+---
+
+## 📜 مجوز
+
+این پروژه تحت مجوز MIT منتشر شده است.
+
+---
+
+**آخرین بروزرسانی:** فروردین ۱۴۰۵~~~~
+> 
+> ~~~~
