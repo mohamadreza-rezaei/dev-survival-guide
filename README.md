@@ -61,29 +61,29 @@
 | [thealibigdeli.ir/mirrors](https://thealibigdeli.ir/mirrors) ⭐ | میرور لینوکس و نرم‌افزارها |
 | [runflare.com/mirrors](https://runflare.com/mirrors/) | میرور‌های نرم‌افزاری |
 | [megan.ir/megan-hub](https://megan.ir/megan-hub) | هاب مگان |
-| [arvancloud.ir - Docker](https://www.arvancloud.ir/fa/dev/docker) | میرور Docker آروان |
+| [arvancloud.ir - Docker](https://www.arvancloud.ir/fa/dev/docker) ⭐| میرور Docker آروان |
 | [arvancloud.ir - Linux Repository](https://www.arvancloud.ir/fa/dev/linux-repository) | مخازن لینوکس آروان |
 | [liara.ir/mirrors](https://liara.ir/mirrors/) | میرور‌های لیارا |
 ---
 ## 📦 میرور npm
 | لینک | توضیحات |
 |------|---------|
-| [megan.ir/hub/npm](https://megan.ir/hub/npm) | میرور npm مگان |
+| [megan.ir/hub/npm](https://megan.ir/hub/npm)⭐ | میرور npm مگان |
 | [runflare.com/mirrors/npm-mirror](https://runflare.com/mirrors/npm-mirror/) | میرور npm ران‌فلر |
-| [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
+| [iran.chabokan.net](https://iran.chabokan.net/#services)  | سرویس‌های چابکان |
 ---
 ## 🎼 میرور Composer (PHP/Laravel)
 | لینک | توضیحات |
 |------|---------|
-| [megan.ir/hub/composer](https://megan.ir/hub/composer) | میرور Composer مگان |
+| [megan.ir/hub/composer](https://megan.ir/hub/composer) ⭐| میرور Composer مگان |
 | [runflare.com/mirrors/composer-mirror](https://runflare.com/mirrors/composer-mirror/) | میرور Composer ران‌فلر |
-| [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
+| [iran.chabokan.net](https://iran.chabokan.net/#services)  | سرویس‌های چابکان |
 ---
 ## 🔧 سرویس ها
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/dns-servers](https://thealibigdeli.ir/dns-servers) | سرورهای DNS داخلی |
-| [thealibigdeli.ir/alternative-services-and-solutions](https://thealibigdeli.ir/alternative-services-and-solutions) | سرویس‌ها و راه‌حل‌های جایگزین |
+| [thealibigdeli.ir/alternative-services-and-solutions](https://thealibigdeli.ir/alternative-services-and-solutions) ⭐| سرویس‌ها و راه‌حل‌های جایگزین |
 | [thealibigdeli.ir/software-bank](https://thealibigdeli.ir/software-bank) | بانک نرم‌افزار |
 | [thealibigdeli.ir/os-bank](https://thealibigdeli.ir/os-bank) | بانک سیستم‌عامل‌ها |
 ---
@@ -97,7 +97,7 @@
 | [git.ir/article/django-docs](https://git.ir/article/django-docs/) | مستندات Django |
 | [git.ir/article/python-docs](https://git.ir/article/python-docs/) | مستندات Python |
 | [docs.parchlinux.com](https://docs.parchlinux.com/) | مستندات Parch Linux |
-|[Laravel 12  Docs](https://git.ir/media/uploads/2026/03/11/laravel-docs-12x.zip)  |  مستندات لاراول ۱۲| 
+|[Laravel 12  Docs](https://git.ir/media/uploads/2026/03/11/laravel-docs-12x.zip)⭐  |  مستندات لاراول ۱۲| 
 ---
 ## 🛠️ ابزارهای توسعه
 | لینک | توضیحات |
@@ -116,7 +116,7 @@
 ## 👥 شبکه‌های اجتماعی
 | لینک | توضیحات |
 |------|---------|
-| [wisgoon.com](https://wisgoon.com/) ⭐ | شبکه اجتماعی ویسگون |
+| [wisgoon.com](https://wisgoon.com/)  | شبکه اجتماعی ویسگون |
 | [rubika.ir](https://m.rubika.ir/) | پیام‌رسان روبیکا |
 | [web.bale.ai](https://web.bale.ai) | پیام‌رسان بله |
 ---
@@ -124,12 +124,12 @@
 ### موسیقی
 | لینک | توضیحات |
 |------|---------|
-| [ememay.ir - بهترین آهنگ‌ها](https://ememay.ir/blog-tag/best-songs/) | مجموعه آهنگ‌های برتر |
+| [ememay.ir - بهترین آهنگ‌ها](https://ememay.ir/blog-tag/best-songs/) ⭐| مجموعه آهنگ‌های برتر |
 ### بازی
 | لینک | توضیحات |
 |------|---------|
 | [downloadha.com - بازی AAA](https://www.downloadha.com/tag/%D8%A8%D8%A7%D8%B2%DB%8C-aaa/) | دانلود بازی‌های AAA |
-| [Gameup.ir - گیم آپ](https://gameup.ir/) | گیم هاب ایرانی |
+| [Gameup.ir - گیم آپ](https://gameup.ir/) ⭐| گیم هاب ایرانی |
 ---
 ## 🤝 مشارکت
 اگر منبع یا لینک مفید دیگری می‌شناسید، لطفاً از طریق Pull Request یا Issue اطلاع دهید.
