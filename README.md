@@ -1,3 +1,5 @@
+
+```
 # راهنمای توسعه‌دهندگان در زمان قطعی نت جهانی 🌐
 
 ---
@@ -10,6 +12,8 @@
 - [گیت‌لب داخلی](#-گیت‌لب-داخلی)
 - [سایت‌های پرکاربرد](#-سایت‌های-پرکاربرد)
 - [میرور‌ها](#-میرور‌ها)
+- [میرور npm](#-میرور-npm)
+- [میرور Composer](#-میرور-composer)
 - [DNS و تنظیمات](#-dns-و-تنظیمات)
 - [داکیومنت‌های آفلاین](#-داکیومنت‌های-آفلاین)
 - [هوش مصنوعی لوکال](#-هوش-مصنوعی-لوکال)
@@ -70,6 +74,8 @@
 | لینک | توضیحات |
 |------|---------|
 | [iran.chabokan.net](https://iran.chabokan.net/) ⭐ | مجموعه سرویس‌های داخلی چابکان |
+| [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐ | راهنماها و منابع جامع |
+| [git.ir](https://git.ir/) ⭐ | آموزش‌ها و دانلودهای متن‌باز |
 
 ---
 
@@ -79,6 +85,30 @@
 |------|---------|
 | [thealibigdeli.ir/mirrors](https://thealibigdeli.ir/mirrors) ⭐ | میرور لینوکس و نرم‌افزارها |
 | [runflare.com/mirrors](https://runflare.com/mirrors/) | میرور‌های نرم‌افزاری |
+| [megan.ir/megan-hub](https://megan.ir/megan-hub) | هاب مگان |
+| [arvancloud.ir - Docker](https://www.arvancloud.ir/fa/dev/docker) | میرور Docker آروان |
+| [arvancloud.ir - Linux Repository](https://www.arvancloud.ir/fa/dev/linux-repository) | مخازن لینوکس آروان |
+| [liara.ir/mirrors](https://liara.ir/mirrors/) | میرور‌های لیارا |
+
+---
+
+## 📦 میرور npm
+
+| لینک | توضیحات |
+|------|---------|
+| [megan.ir/hub/npm](https://megan.ir/hub/npm) | میرور npm مگان |
+| [runflare.com/mirrors/npm-mirror](https://runflare.com/mirrors/npm-mirror/) | میرور npm ران‌فلر |
+| [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
+
+---
+
+## 🎼 میرور Composer (PHP/Laravel)
+
+| لینک | توضیحات |
+|------|---------|
+| [megan.ir/hub/composer](https://megan.ir/hub/composer) | میرور Composer مگان |
+| [runflare.com/mirrors/composer-mirror](https://runflare.com/mirrors/composer-mirror/) | میرور Composer ران‌فلر |
+| [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
 
 ---
 
@@ -165,6 +195,5 @@
 
 ---
 
-**آخرین بروزرسانی:** فروردین ۱۴۰۵~~~~
-> 
-> ~~~~
+**آخرین بروزرسانی:** فروردین ۱۴۰۵
+```
