@@ -97,6 +97,7 @@
 | [git.ir/article/django-docs](https://git.ir/article/django-docs/) | مستندات Django |
 | [git.ir/article/python-docs](https://git.ir/article/python-docs/) | مستندات Python |
 | [docs.parchlinux.com](https://docs.parchlinux.com/) | مستندات Parch Linux |
+|[Laravel 12  Docs](https://git.ir/media/uploads/2026/03/11/laravel-docs-12x.zip)  داکیومنت‌های لاراول ورژن ۱۲  |
 ---
 ## 🛠️ ابزارهای توسعه
 | لینک | توضیحات |
