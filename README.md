@@ -1,11 +1,6 @@
-
-```
 # راهنمای توسعه‌دهندگان در زمان قطعی نت جهانی 🌐
-
 ---
-
 ## 📋 فهرست مطالب
-
 - [مقدمه](#-مقدمه)
 - [موتورهای جستجو](#-موتورهای-جستجو)
 - [هوش مصنوعی](#-هوش-مصنوعی)
@@ -16,71 +11,51 @@
 - [میرور Composer](#-میرور-composer)
 - [DNS و تنظیمات](#-dns-و-تنظیمات)
 - [داکیومنت‌های آفلاین](#-داکیومنت‌های-آفلاین)
-- [هوش مصنوعی لوکال](#-هوش-مصنوعی-لوکال)
-- [شبکه‌های اجتماعی](#-شبکه‌های-اجتماعی)
+- [ابزارهای توسعه](#-ابزارهای-توسعه)
 - [آموزش‌ها و راهنماها](#-آموزش‌ها-و-راهنماها)
+- [شبکه‌های اجتماعی](#-شبکه‌های-اجتماعی)
 - [سرگرمی](#-سرگرمی)
-
+- [مشارکت](#-مشارکت)
+- [مجوز](#-مجوز)
 ---
-
 ## 🌍 مقدمه
-
 در زمان قطعی اینترنت جهانی و تبدیل شدن آن به اینترانت داخلی، دسترسی به سرویس‌ها و ابزارهای مورد نیاز توسعه‌دهندگان محدود می‌شود. این راهنما شامل لینک‌های جایگزین و سرویس‌های داخلی است که در این شرایط می‌توانند کمک‌کننده باشند.
-
 > ⭐ = پیشنهادی از طرف تیم توسعه
-
 ---
-
 ## 🔍 موتورهای جستجو
-
 | لینک | توضیحات |
 |------|---------|
 | [search.bertina.ir](https://search.bertina.ir/) ⭐ | موتور جستجوی داخلی |
 | [gerdoo.me](https://gerdoo.me/) | موتور جستجوی فارسی |
 | [zarebin.ir](https://zarebin.ir/) | موتور جستجوی زربین |
-
 ---
-
 ## 🤖 هوش مصنوعی
-
 ### آنلاین
-
 | لینک | توضیحات |
 |------|---------|
 | [chat.boofai.com](https://chat.boofai.com/) ⭐ | هوش مصنوعی فارسی |
 | [llm.bertina.ir](https://llm.bertina.ir/) | هوش مصنوعی برتینا |
-
 ### لوکال (آفلاین)
-
 | لینک | توضیحات |
 |------|---------|
 | [LM Studio](https://git.ir/article/lmstudio-setup/) ⭐ | اجرای مدل‌های LLM روی سیستم محلی |
 | [Ollama](https://git.ir/article/ollama-setup/) | اجرای مدل‌های متن‌باز به صورت لوکال |
 | [ComfyUI](https://git.ir/article/comfyui-offline/) | هوش مصنوعی تولید تصویر (آفلاین) |
-
 ---
-
 ## 📦 گیت‌لب داخلی
-
 | لینک | توضیحات |
 |------|---------|
 | [hamgit.ir](https://hamgit.ir/) ⭐ | گیت‌لب داخلی هم‌گیت |
 | [gitlab.chabokan.net](https://gitlab.chabokan.net) | گیت‌لب چابکان |
-
 ---
-
 ## 🌐 سایت‌های پرکاربرد
-
 | لینک | توضیحات |
 |------|---------|
 | [iran.chabokan.net](https://iran.chabokan.net/) ⭐ | مجموعه سرویس‌های داخلی چابکان |
 | [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐ | راهنماها و منابع جامع |
 | [git.ir](https://git.ir/) ⭐ | آموزش‌ها و دانلودهای متن‌باز |
-
 ---
-
 ## 💾 میرور‌ها
-
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/mirrors](https://thealibigdeli.ir/mirrors) ⭐ | میرور لینوکس و نرم‌افزارها |
@@ -89,42 +64,30 @@
 | [arvancloud.ir - Docker](https://www.arvancloud.ir/fa/dev/docker) | میرور Docker آروان |
 | [arvancloud.ir - Linux Repository](https://www.arvancloud.ir/fa/dev/linux-repository) | مخازن لینوکس آروان |
 | [liara.ir/mirrors](https://liara.ir/mirrors/) | میرور‌های لیارا |
-
 ---
-
 ## 📦 میرور npm
-
 | لینک | توضیحات |
 |------|---------|
 | [megan.ir/hub/npm](https://megan.ir/hub/npm) | میرور npm مگان |
 | [runflare.com/mirrors/npm-mirror](https://runflare.com/mirrors/npm-mirror/) | میرور npm ران‌فلر |
 | [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
-
 ---
-
 ## 🎼 میرور Composer (PHP/Laravel)
-
 | لینک | توضیحات |
 |------|---------|
 | [megan.ir/hub/composer](https://megan.ir/hub/composer) | میرور Composer مگان |
 | [runflare.com/mirrors/composer-mirror](https://runflare.com/mirrors/composer-mirror/) | میرور Composer ران‌فلر |
 | [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
-
 ---
-
 ## 🔧 DNS و تنظیمات
-
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/dns-servers](https://thealibigdeli.ir/dns-servers) | سرورهای DNS داخلی |
 | [thealibigdeli.ir/alternative-services-and-solutions](https://thealibigdeli.ir/alternative-services-and-solutions) | سرویس‌ها و راه‌حل‌های جایگزین |
 | [thealibigdeli.ir/software-bank](https://thealibigdeli.ir/software-bank) | بانک نرم‌افزار |
 | [thealibigdeli.ir/os-bank](https://thealibigdeli.ir/os-bank) | بانک سیستم‌عامل‌ها |
-
 ---
-
 ## 📚 داکیومنت‌های آفلاین
-
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/official-docs](https://thealibigdeli.ir/official-docs/) ⭐ | مستندات رسمی |
@@ -134,66 +97,42 @@
 | [git.ir/article/django-docs](https://git.ir/article/django-docs/) | مستندات Django |
 | [git.ir/article/python-docs](https://git.ir/article/python-docs/) | مستندات Python |
 | [docs.parchlinux.com](https://docs.parchlinux.com/) | مستندات Parch Linux |
-
 ---
-
 ## 🛠️ ابزارهای توسعه
-
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/vscode-extensions](https://thealibigdeli.ir/vscode-extensions) | افزونه‌های VSCode |
 | [thealibigdeli.ir/ubuntu-solutions](https://thealibigdeli.ir/ubuntu-solutions) | راه‌حل‌های اوبونتو |
-
 ---
-
 ## 📖 آموزش‌ها و راهنماها
-
 | لینک | توضیحات |
 |------|---------|
 | [میرور Ubuntu](https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-mirror-%D9%87%D8%A7%DB%8C-ubuntu-%D8%A8%D8%A7-%D8%A2%D8%AF%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C/) | راهنمای میرور Ubuntu |
 | [میرور PyPI](https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-pypi-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA-%D9%88-%D8%AC%D9%88%DB%8C-%D9%BE%DA%A9%DB%8C%D8%AC-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86/) | راهنمای میرور PyPI |
 | [ابزارهای توصیه شده](https://thealibigdeli.ir/blog/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA/) | ابزارهای جایگزین |
 | [کاربرد DNS](https://thealibigdeli.ir/blog/%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-dns-%D8%AF%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%B4%D8%A8%DA%A9%D9%87-%D9%88-%DA%AF%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D9%87%D8%A7/) | راهنمای DNS |
-
 ---
-
 ## 👥 شبکه‌های اجتماعی
-
 | لینک | توضیحات |
 |------|---------|
 | [wisgoon.com](https://wisgoon.com/) ⭐ | شبکه اجتماعی ویسگون |
 | [rubika.ir](https://m.rubika.ir/) | پیام‌رسان روبیکا |
 | [web.bale.ai](https://web.bale.ai) | پیام‌رسان بله |
-
 ---
-
 ## 🎮 سرگرمی
-
 ### موسیقی
-
 | لینک | توضیحات |
 |------|---------|
 | [ememay.ir - بهترین آهنگ‌ها](https://ememay.ir/blog-tag/best-songs/) | مجموعه آهنگ‌های برتر |
-
 ### بازی
-
 | لینک | توضیحات |
 |------|---------|
 | [downloadha.com - بازی AAA](https://www.downloadha.com/tag/%D8%A8%D8%A7%D8%B2%DB%8C-aaa/) | دانلود بازی‌های AAA |
-
 ---
-
 ## 🤝 مشارکت
-
 اگر منبع یا لینک مفید دیگری می‌شناسید، لطفاً از طریق Pull Request یا Issue اطلاع دهید.
-
 ---
-
 ## 📜 مجوز
-
 این پروژه تحت مجوز MIT منتشر شده است.
-
 ---
-
 **آخرین بروزرسانی:** فروردین ۱۴۰۵
-```
