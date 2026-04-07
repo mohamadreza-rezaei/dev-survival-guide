@@ -128,6 +128,7 @@
 | لینک | توضیحات |
 |------|---------|
 | [downloadha.com - بازی AAA](https://www.downloadha.com/tag/%D8%A8%D8%A7%D8%B2%DB%8C-aaa/) | دانلود بازی‌های AAA |
+| [Gameup.ir - گیم آپ](https://gameup.ir/) | گیم هاب ایرانی |
 ---
 ## 🤝 مشارکت
 اگر منبع یا لینک مفید دیگری می‌شناسید، لطفاً از طریق Pull Request یا Issue اطلاع دهید.
