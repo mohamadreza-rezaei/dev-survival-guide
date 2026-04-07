@@ -79,7 +79,7 @@
 | [runflare.com/mirrors/composer-mirror](https://runflare.com/mirrors/composer-mirror/) | میرور Composer ران‌فلر |
 | [iran.chabokan.net](https://iran.chabokan.net/#services) ⭐ | سرویس‌های چابکان |
 ---
-## 🔧 DNS و تنظیمات
+## 🔧 سرویس ها
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/dns-servers](https://thealibigdeli.ir/dns-servers) | سرورهای DNS داخلی |
