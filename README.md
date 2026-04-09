@@ -100,7 +100,7 @@
 | [arvancloud.ir - Docker](https://www.arvancloud.ir/fa/dev/docker) ⭐| میرور Docker آروان |
 | [arvancloud.ir - Linux Repository](https://www.arvancloud.ir/fa/dev/linux-repository) | مخازن لینوکس آروان |
 | [liara.ir/mirrors](https://liara.ir/mirrors/) | میرور‌های لیارا |
-| [liara.ir/mirrors](https://hamravesh.com/blog/container-registry-mirroring-and-caching/) ⭐ | راهنمای استفاده از کش‌رجیستری‌ها و میرورهای همروش در شرایط قطعی اینترنت |
+| [hamravesh /mirrors](https://hamravesh.com/blog/container-registry-mirroring-and-caching/) ⭐ | راهنمای استفاده از کش‌رجیستری‌ها و میرورهای همروش در شرایط قطعی اینترنت |
 | [runflare.com/mirrors](https://runflare.com/mirrors/) | میرور‌های ران‌فلر |
 ---
 ## 📦 میرور npm
