@@ -86,10 +86,10 @@
 ## 🌐 سایت‌های پرکاربرد
 | لینک | توضیحات |
 |------|---------|
-| [iran.chabokan.net](https://iran.chabokan.net/) ⭐🚀 | مجموعه سرویس‌های داخلی چابکان |
-| [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐🚀 | راهنماها و منابع جامع |
-| [git.ir](https://git.ir/) ⭐ 🚀| آموزش‌ها و دانلودهای متن‌باز |
-| [devneeds.ir](https://devneeds.ir) ⭐🚀 | مخازن و ابزارهای توسعه‌دهندگان |
+| [iran.chabokan.net](https://iran.chabokan.net/) ⭐ | مجموعه سرویس‌های داخلی چابکان |
+| [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐| راهنماها و منابع جامع |
+| [git.ir](https://git.ir/) ⭐ | آموزش‌ها و دانلودهای متن‌باز |
+| [devneeds.ir](https://devneeds.ir) ⭐ | مخازن و ابزارهای توسعه‌دهندگان |
 ---
 ## 💾 میرور‌ها
 | لینک | توضیحات |
@@ -141,7 +141,7 @@
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/vscode-extensions](https://thealibigdeli.ir/vscode-extensions) | افزونه‌های VSCode |
-| [vscode.devneeds.ir](https://vscode.devneeds.ir/) | افزونه‌های VSCode |
+| [vscode.devneeds.ir](https://vscode.devneeds.ir/)⭐🔥 | افزونه‌های VSCode |
 | [thealibigdeli.ir/ubuntu-solutions](https://thealibigdeli.ir/ubuntu-solutions) | راه‌حل‌های اوبونتو |
 | [https://lib.arvancloud.ir/libraries](https://lib.arvancloud.ir/libraries) | کتابخانه‌های JavaScript و CSS شناخته شده با CDN داخلی |
 ---
