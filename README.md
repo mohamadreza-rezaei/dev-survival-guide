@@ -7,6 +7,7 @@
 - [موتورهای جستجو](#-موتورهای-جستجو)
 - [هوش مصنوعی](#-هوش-مصنوعی)
 - [گیت‌لب داخلی](#-گیتلب-داخلی)
+- [ریپازیتوری و مقالات](#-ریپازیتوری-و-مقالات)
 - [سایت‌های پرکاربرد](#-سایتهای-پرکاربرد)
 - [میرور‌ها](#-میرورها)
 - [میرور npm](#-میرور-npm)
@@ -18,6 +19,7 @@
 - [استقرار پروژه](#-استقرار-پروژه)
 - [جلسات آنلاین](#-جلسات-آنلاین)
 - [آموزش](#-آموزش)
+- [مانیتورینگ و وضعیت شبکه](#-مانیتورینگ-و-وضعیت-شبکه)
 - [شبکه‌های اجتماعی](#-شبکههای-اجتماعی)
 - [سرگرمی](#-سرگرمی)
 - [مشارکت](#-مشارکت)
@@ -58,7 +60,7 @@
 | [zigap.ir](https://zigap.ir/) | هوش مصنوعی زیگپ |
 | [roboo.ir](https://roboo.ir/) | هوش مصنوعی روبو |
 | [megagpt.io](https://megagpt.io/) | هوش مصنوعی مگا |
-| [digimark-ai.com](https://digimark-ai.com/) | اولین پلتفرم تولید متن، عکس، صوت و ویدئو با هوش مصنوعی |
+| [digimark-ai.com](https://digimark-ai.com/) |  پلتفرم تولید متن، عکس، صوت و ویدئو با هوش مصنوعی |
 
 ### لوکال (آفلاین)
 | لینک | توضیحات |
@@ -75,12 +77,19 @@
 |[https://git.arvancloud.ir/arvancloud](https://git.arvancloud.ir/arvancloud)| گیت‌لب آروان |
 |[https://gitlab.aranserver.com](https://gitlab.aranserver.com/)|  گیت‌لب ارن سرور |
 ---
+## 📚 ریپازیتوری و مقالات
+| لینک | توضیحات |
+|------|---------|
+| [github.devneeds.ir](https://github.devneeds.ir/)  ⭐| مخزن گیتهاب داخلی |
+| [medium.devneeds.ir](https://medium.devneeds.ir/) | مقالات و آموزش‌ها |
+---
 ## 🌐 سایت‌های پرکاربرد
 | لینک | توضیحات |
 |------|---------|
 | [iran.chabokan.net](https://iran.chabokan.net/) ⭐ | مجموعه سرویس‌های داخلی چابکان |
 | [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐ | راهنماها و منابع جامع |
 | [git.ir](https://git.ir/) ⭐ | آموزش‌ها و دانلودهای متن‌باز |
+| [devneeds.ir](https://devneeds.ir) ⭐ | مخازن و ابزارهای توسعه‌دهندگان |
 ---
 ## 💾 میرور‌ها
 | لینک | توضیحات |
@@ -91,6 +100,8 @@
 | [arvancloud.ir - Docker](https://www.arvancloud.ir/fa/dev/docker) ⭐| میرور Docker آروان |
 | [arvancloud.ir - Linux Repository](https://www.arvancloud.ir/fa/dev/linux-repository) | مخازن لینوکس آروان |
 | [liara.ir/mirrors](https://liara.ir/mirrors/) | میرور‌های لیارا |
+| [liara.ir/mirrors](https://hamravesh.com/blog/container-registry-mirroring-and-caching/) ⭐ | راهنمای استفاده از کش‌رجیستری‌ها و میرورهای همروش در شرایط قطعی اینترنت |
+| [runflare.com/mirrors](https://runflare.com/mirrors/) | میرور‌های ران‌فلر |
 ---
 ## 📦 میرور npm
 | لینک | توضیحات |
@@ -130,7 +141,9 @@
 | لینک | توضیحات |
 |------|---------|
 | [thealibigdeli.ir/vscode-extensions](https://thealibigdeli.ir/vscode-extensions) | افزونه‌های VSCode |
+| [vscode.devneeds.ir](https://vscode.devneeds.ir/) | افزونه‌های VSCode |
 | [thealibigdeli.ir/ubuntu-solutions](https://thealibigdeli.ir/ubuntu-solutions) | راه‌حل‌های اوبونتو |
+| [https://lib.arvancloud.ir/libraries](https://lib.arvancloud.ir/libraries) | کتابخانه‌های JavaScript و CSS شناخته شده با CDN داخلی |
 ---
 ## 📖 آموزش‌ها و راهنماها
 | لینک | توضیحات |
@@ -157,6 +170,12 @@
 | لینک | توضیحات |
 |------|---------|
 | [roocket.ir](https://roocket.ir/) ⭐ | آموزش برنامه‌نویسی و توسعه نرم‌افزار |
+---
+## 📡 مانیتورینگ و وضعیت شبکه
+| لینک | توضیحات |
+|------|---------|
+| [radar.chabokan.net](https://radar.chabokan.net/) | رادار چابکان - بررسی وضعیت سرویس‌ها |
+| [radar.arvancloud.ir](https://radar.arvancloud.ir/) | رادار آروان - مانیتورینگ شبکه |
 ---
 ## 👥 شبکه‌های اجتماعی
 | لینک | توضیحات |
