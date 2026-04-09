@@ -70,7 +70,7 @@
 | [hamgit.ir](https://hamgit.ir/) ⭐ | گیت‌لب  هم‌گیت |
 | [gitlab.chabokan.net](https://gitlab.chabokan.net) | گیت‌لب چابکان |
 |[https://git.arvancloud.ir/arvancloud](https://git.arvancloud.ir/arvancloud)| گیت‌لب آروان |
-|[https://git.arvancloud.ir/arvancloud](https://gitlab.aranserver.com/)|  گیت‌لب ارن سرور |
+|[https://gitlab.aranserver.com](https://gitlab.aranserver.com/)|  گیت‌لب ارن سرور |
 ---
 ## 🌐 سایت‌های پرکاربرد
 | لینک | توضیحات |
