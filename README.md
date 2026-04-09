@@ -72,7 +72,7 @@
 ## 📦 گیت‌لب داخلی
 | لینک | توضیحات |
 |------|---------|
-| [hamgit.ir](https://hamgit.ir/) ⭐ | گیت‌لب  هم‌گیت |
+| [hamgit.ir](https://hamgit.ir/) ⭐🔥 | گیت‌لب  هم‌گیت |
 | [gitlab.chabokan.net](https://gitlab.chabokan.net) | گیت‌لب چابکان |
 |[https://git.arvancloud.ir/arvancloud](https://git.arvancloud.ir/arvancloud)| گیت‌لب آروان |
 |[https://gitlab.aranserver.com](https://gitlab.aranserver.com/)|  گیت‌لب ارن سرور |
@@ -80,16 +80,16 @@
 ## 📚 ریپازیتوری و مقالات
 | لینک | توضیحات |
 |------|---------|
-| [github.devneeds.ir](https://github.devneeds.ir/)  ⭐| مخزن گیتهاب داخلی |
-| [medium.devneeds.ir](https://medium.devneeds.ir/) | مقالات و آموزش‌ها |
+| [github.devneeds.ir](https://github.devneeds.ir/)  ⭐🔥| مخزن گیتهاب داخلی |
+| [medium.devneeds.ir](https://medium.devneeds.ir/) ⭐🔥| مقالات و آموزش‌ها |
 ---
 ## 🌐 سایت‌های پرکاربرد
 | لینک | توضیحات |
 |------|---------|
-| [iran.chabokan.net](https://iran.chabokan.net/) ⭐ | مجموعه سرویس‌های داخلی چابکان |
-| [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐ | راهنماها و منابع جامع |
-| [git.ir](https://git.ir/) ⭐ | آموزش‌ها و دانلودهای متن‌باز |
-| [devneeds.ir](https://devneeds.ir) ⭐ | مخازن و ابزارهای توسعه‌دهندگان |
+| [iran.chabokan.net](https://iran.chabokan.net/) ⭐🚀 | مجموعه سرویس‌های داخلی چابکان |
+| [thealibigdeli.ir](https://thealibigdeli.ir/) ⭐🚀 | راهنماها و منابع جامع |
+| [git.ir](https://git.ir/) ⭐ 🚀| آموزش‌ها و دانلودهای متن‌باز |
+| [devneeds.ir](https://devneeds.ir) ⭐🚀 | مخازن و ابزارهای توسعه‌دهندگان |
 ---
 ## 💾 میرور‌ها
 | لینک | توضیحات |
