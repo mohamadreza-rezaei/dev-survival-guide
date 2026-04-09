@@ -134,7 +134,7 @@
 |------|---------|
 | [میرور Ubuntu](https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-mirror-%D9%87%D8%A7%DB%8C-ubuntu-%D8%A8%D8%A7-%D8%A2%D8%AF%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C/) | راهنمای میرور Ubuntu |
 | [میرور PyPI](https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-pypi-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA-%D9%88-%D8%AC%D9%88%DB%8C-%D9%BE%DA%A9%DB%8C%D8%AC-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86/) | راهنمای میرور PyPI |
-| [ابزارهای توصیه شده](https://thealibigdeli.ir/blog/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA/) | ابزارهای جایگزین |
+| [ابزارهای توسعه](https://thealibigdeli.ir/blog/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA/) ⭐ | ابزار های توسعه در زمان قطعی اینترنت |
 | [کاربرد DNS](https://thealibigdeli.ir/blog/%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-dns-%D8%AF%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%B4%D8%A8%DA%A9%D9%87-%D9%88-%DA%AF%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D9%87%D8%A7/) | راهنمای DNS |
 ---
 ## 📹 جلسات آنلاین
