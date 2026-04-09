@@ -101,7 +101,6 @@
 | [arvancloud.ir - Linux Repository](https://www.arvancloud.ir/fa/dev/linux-repository) | مخازن لینوکس آروان |
 | [liara.ir/mirrors](https://liara.ir/mirrors/) | میرور‌های لیارا |
 | [hamravesh /mirrors](https://hamravesh.com/blog/container-registry-mirroring-and-caching/) ⭐ | راهنمای استفاده از کش‌رجیستری‌ها و میرورهای همروش در شرایط قطعی اینترنت |
-| [runflare.com/mirrors](https://runflare.com/mirrors/) | میرور‌های ران‌فلر |
 ---
 ## 📦 میرور npm
 | لینک | توضیحات |
