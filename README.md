@@ -36,6 +36,9 @@
 |------|---------|
 | [chat.boofai.com](https://chat.boofai.com/) ⭐ | هوش مصنوعی فارسی |
 | [llm.bertina.ir](https://llm.bertina.ir/) | هوش مصنوعی برتینا |
+| [hooshang.ai](https://hooshang.ai/) | هوش مصنوعی هوشنگ |
+| [avesta.gptyar.com]( https://avesta.gptyar.com/) | هوش مصنوعی اوستا |
+| [zigap.ir](https://zigap.ir/) | هوش مصنوعی زیگپ |
 ### لوکال (آفلاین)
 | لینک | توضیحات |
 |------|---------|
