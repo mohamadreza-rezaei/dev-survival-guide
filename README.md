@@ -29,14 +29,14 @@
 ## 🔗 لینکدونی
 | لینک | توضیحات |
 |------|---------|
-| [linkdooni.site](https://linkdooni.site/) | مجموعه لینک‌های پرکاربرد |
+| [linkdooni.site](https://linkdooni.site/) ⭐ | مجموعه لینک‌های پرکاربرد |
 | [digiato.com/training/most-used-iranian-sites](https://digiato.com/training/most-used-iranian-sites) | معرفی سایت‌های ایرانی پرکاربرد |
 | [zoomit.ir/websites](https://www.zoomit.ir/websites/342552-websites-directory-internet-shutdown) | دایرکتوری سایت‌های مفید |
 ---
 ## 🧰 افزونه‌ها و جعبه‌ابزار
 | لینک | توضیحات |
 |------|---------|
-| [dastyar.io](https://dastyar.io/) | ابزارهای آنلاین و آفلاین |
+| [dastyar.io](https://dastyar.io/) ⭐ | ابزارهای آنلاین و آفلاین |
 | [widgetify.ir](https://app.widgetify.ir/) | ابزارک‌های کاربردی |
 ---
 ## 🔍 موتورهای جستجو
@@ -57,6 +57,8 @@
 | [zigap.ir](https://zigap.ir/) | هوش مصنوعی زیگپ |
 | [roboo.ir](https://roboo.ir/) | هوش مصنوعی روبو |
 | [megagpt.io](https://megagpt.io/) | هوش مصنوعی مگا |
+| [digimark-ai.com](https://digimark-ai.com/) | اولین پلتفرم تولید متن، عکس، صوت و ویدئو با هوش مصنوعی |
+
 ### لوکال (آفلاین)
 | لینک | توضیحات |
 |------|---------|
@@ -145,7 +147,7 @@
 ## 🎓 آموزش
 | لینک | توضیحات |
 |------|---------|
-| [roocket.ir](https://roocket.ir/) | آموزش برنامه‌نویسی و توسعه نرم‌افزار |
+| [roocket.ir](https://roocket.ir/) ⭐ | آموزش برنامه‌نویسی و توسعه نرم‌افزار |
 ---
 ## 👥 شبکه‌های اجتماعی
 | لینک | توضیحات |
