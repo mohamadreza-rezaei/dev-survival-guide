@@ -15,6 +15,7 @@
 - [سرویس ها](#-سرویس-ها)
 - [داکیومنت‌های آفلاین](#-داکیومنتهای-آفلاین)
 - [ابزارهای توسعه](#-ابزارهای-توسعه)
+- [ابزارها و سرویس‌های عمومی](#-ابزارها-و-سرویس‌های-عمومی)
 - [آموزش‌ها و راهنماها](#-آموزشها-و-راهنماها)
 - [استقرار پروژه](#-استقرار-پروژه)
 - [جلسات آنلاین](#-جلسات-آنلاین)
@@ -61,7 +62,10 @@
 | [roboo.ir](https://roboo.ir/) | هوش مصنوعی روبو |
 | [megagpt.io](https://megagpt.io/) | هوش مصنوعی مگا |
 | [digimark-ai.com](https://digimark-ai.com/) |  پلتفرم تولید متن، عکس، صوت و ویدئو با هوش مصنوعی |
-
+| [soore.ai](https://soore.ai/)  | هوش مصنوعی سوره  |
+| [chatone.irangpu.com](https://chatone.irangpu.com/)  | هوش مصنوعی چت وان  |
+| [web.ivira.ai](https://web.ivira.ai/)  | هوش مصنوعی  ویرا|
+| [gapgpt.app](https://gapgpt.app/)  | هوش مصنوعی  گپ |
 ### لوکال (آفلاین)
 | لینک | توضیحات |
 |------|---------|
@@ -144,6 +148,14 @@
 | [thealibigdeli.ir/ubuntu-solutions](https://thealibigdeli.ir/ubuntu-solutions) | راه‌حل‌های اوبونتو |
 | [https://lib.arvancloud.ir/libraries](https://lib.arvancloud.ir/libraries) | کتابخانه‌های JavaScript و CSS شناخته شده با CDN داخلی |
 ---
+## 🛠️ ابزارها و سرویس‌های عمومی
+| لینک | توضیحات |
+|------|---------|
+| [llm.targoman.ir](https://llm.targoman.ir/) | دستیار هوشمند فارسی ترگمان |
+| [files.ir](https://files.ir/) | فضای آپلود فایل |
+| [neshan.org/maps](https://neshan.org/maps) | نقشه و مسیریابی نشان |
+| [chmail.ir](https://www.chmail.ir/) | رایانامه چاپار |
+---
 ## 📖 آموزش‌ها و راهنماها
 | لینک | توضیحات |
 |------|---------|
@@ -159,6 +171,7 @@
 | [hamravesh.com](https://hamravesh.com/) | همروش - خدمات ابری |
 | [runflare.com](https://runflare.com/) | ران‌فلر - پلتفرم توسعه |
 | [pachim.sh](https://pachim.sh/) | پچیم - استقرار پروژه |
+| [liara.ir](https://liara.ir/) | خدمات رایانش ابری لیارا |
 ---
 ## 📹 جلسات آنلاین
 | لینک | توضیحات |
