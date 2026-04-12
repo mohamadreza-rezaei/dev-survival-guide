@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>راهنمای بقای توسعه‌دهنده 🌐</title>
+    
+    <!-- فونت وزیر -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    
+    <!-- آیکون‌ها -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #334155;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --accent: #0ea5e9;
+            --accent-hover: #0284c7;
+            --badge-bg: rgba(249, 115, 22, 0.2);
+            --badge-text: #fb923c;
+            --border: #475569;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* هدر */
+        .header {
+            background-color: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 1rem 0;
+        }
+
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo i {
+            color: var(--accent);
+            font-size: 1.5rem;
+        }
+
+        .logo h1 {
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .search-box {
+            position: relative;
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .search-box {
+                display: block;
+            }
+        }
+
+        .search-box input {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            padding: 0.5rem 1rem 0.5rem 2.5rem;
+            width: 16rem;
+            color: var(--text-primary);
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 0.75rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-secondary);
+        }
+
+        /* بنر توضیحات */
+        .hero {
+            background: linear-gradient(to right, rgba(14, 165, 233, 0.15), rgba(14, 165, 233, 0.05));
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .hero p {
+            color: var(--text-secondary);
+            max-width: 42rem;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* محتوای اصلی */
+        .main {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        /* فیلتر دسته‌بندی */
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .filter-btn {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            padding: 0.5rem 1rem;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover {
+            background-color: var(--bg-card);
+        }
+
+        .filter-btn.active {
+            background-color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        /* دسته‌بندی */
+        .category {
+            margin-bottom: 2rem;
+        }
+
+        .category-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .category-count {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .links-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .links-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* کارت لینک */
+        .link-card {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 0.75rem;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s;
+        }
+
+        .link-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .link-icon {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 0.5rem;
+            background-color: rgba(14, 165, 233, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            flex-shrink: 0;
+            transition: all 0.2s;
+        }
+
+        .link-card:hover .link-icon {
+            background-color: var(--accent);
+            color: white;
+        }
+
+        .link-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .link-title {
+            font-weight: 500;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .link-desc {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .link-badge {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.5rem;
+            border-radius: 9999px;
+            background-color: var(--badge-bg);
+            color: var(--badge-text);
+            flex-shrink: 0;
+        }
+
+        /* بدون نتیجه */
+        .no-results {
+            text-align: center;
+            padding: 3rem 0;
+            color: var(--text-secondary);
+            display: none;
+        }
+
+        .no-results i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* فوتر */
+        .footer {
+            border-top: 1px solid var(--border);
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+
+        .footer p {
+            margin-bottom: 0.25rem;
+        }
+
+        /* مخفی کردن */
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- هدر -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <h1>راهنمای بقای توسعه‌دهنده</h1>
+            </div>
+            
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="جستجو...">
+            </div>
+        </div>
+    </header>
+
+    <!-- توضیحات -->
+    <section class="hero">
+        <p>وقتی نت جهانی قطع شد، ما که نمی‌میریم! 💪 این راهنما کمکتون می‌کنه آفلاین هم کد بزنید و زنده بمونید!</p>
+    </section>
+
+    <!-- لینک‌ها -->
+    <main class="main">
+        
+        <!-- فیلتر دسته‌بندی -->
+        <div class="filters" id="filters">
+            <button class="filter-btn active" data-category="">همه</button>
+        </div>
+
+        <!-- لینک‌ها -->
+        <div id="linksContainer"></div>
+
+        <!-- بدون نتیجه -->
+        <div class="no-results" id="noResults">
+            <i class="fas fa-search"></i>
+            <p>نتیجه‌ای یافت نشد</p>
+        </div>
+
+    </main>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <p>آخرین بروزرسانی: فروردین ۱۴۰۵</p>
+        <p>ساخته شده با ❤️ برای تیم توسعه</p>
+    </footer>
+
+    <script>
+        // داده‌ها - همون ساختار قبلی
+        const categories = [
+            {
+                name: 'موتورهای جستجو',
+                icon: '🔍',
+                links: [
+                    { title: 'search.bertina.ir', url: 'https://search.bertina.ir/', description: 'موتور جستجوی داخلی', badge: '🔥', badgeClass: '' },
+                    { title: 'gerdoo.me', url: 'https://gerdoo.me/', description: 'موتور جستجوی فارسی' },
+                    { title: 'zarebin.ir', url: 'https://zarebin.ir/', description: 'موتور جستجوی زربین' },
+                ]
+            },
+            {
+                name: 'هوش مصنوعی',
+                icon: '🤖',
+                links: [
+                    { title: 'chat.boofai.com', url: 'https://chat.boofai.com/', description: 'هوش مصنوعی فارسی', badge: '🔥', badgeClass: '' },
+                    { title: 'llm.bertina.ir', url: 'https://llm.bertina.ir/', description: 'هوش مصنوعی برتینا' },
+                    { title: 'llm.targoman.ir', url: 'https://llm.targoman.ir/', description: 'دستیار هوشمند ترگمان' },
+                ]
+            },
+            {
+                name: 'هوش مصنوعی لوکال',
+                icon: '🖥️',
+                links: [
+                    { title: 'LM Studio', url: 'https://git.ir/article/lmstudio-setup/', description: 'اجرای مدل‌های LLM محلی', badge: '🔥', badgeClass: '' },
+                    { title: 'Ollama', url: 'https://git.ir/article/ollama-setup/', description: 'اجرای مدل‌های متن‌باز' },
+                    { title: 'ComfyUI', url: 'https://git.ir/article/comfyui-offline/', description: 'تولید تصویر آفلاین' },
+                ]
+            },
+            {
+                name: 'گیت‌لب داخلی',
+                icon: '📦',
+                links: [
+                    { title: 'hamgit.ir', url: 'https://hamgit.ir/', description: 'گیت‌لب داخلی هم‌گیت', badge: '🔥', badgeClass: '' },
+                    { title: 'gitlab.chabokan.net', url: 'https://gitlab.chabokan.net', description: 'گیت‌لب چابکان' },
+                ]
+            },
+            {
+                name: 'سایت‌های پرکاربرد',
+                icon: '🌐',
+                links: [
+                    { title: 'iran.chabokan.net', url: 'https://iran.chabokan.net/', description: 'مجموعه سرویس‌های چابکان', badge: '🔥', badgeClass: '' },
+                    { title: 'thealibigdeli.ir', url: 'https://thealibigdeli.ir/', description: 'راهنماها و منابع جامع', badge: '🔥', badgeClass: '' },
+                    { title: 'git.ir', url: 'https://git.ir/', description: 'آموزش‌ها و دانلودهای متن‌باز', badge: '🔥', badgeClass: '' },
+                ]
+            },
+            {
+                name: 'میرور‌ها',
+                icon: '💾',
+                links: [
+                    { title: 'thealibigdeli.ir/mirrors', url: 'https://thealibigdeli.ir/mirrors', description: 'میرور لینوکس و نرم‌افزارها', badge: '🔥', badgeClass: '' },
+                    { title: 'runflare.com/mirrors', url: 'https://runflare.com/mirrors/', description: 'میرور‌های نرم‌افزاری' },
+                    { title: 'megan.ir/megan-hub', url: 'https://megan.ir/megan-hub', description: 'هاب مگان' },
+                    { title: 'arvancloud.ir - Docker', url: 'https://www.arvancloud.ir/fa/dev/docker', description: 'میرور Docker آروان' },
+                    { title: 'arvancloud.ir - Linux', url: 'https://www.arvancloud.ir/fa/dev/linux-repository', description: 'مخازن لینوکس آروان' },
+                    { title: 'liara.ir/mirrors', url: 'https://liara.ir/mirrors/', description: 'میرور‌های لیارا' },
+                ]
+            },
+            {
+                name: 'میرور npm',
+                icon: '📦',
+                links: [
+                    { title: 'megan.ir/hub/npm', url: 'https://megan.ir/hub/npm', description: 'میرور npm مگان' },
+                    { title: 'runflare.com/npm', url: 'https://runflare.com/mirrors/npm-mirror/', description: 'میرور npm ران‌فلر' },
+                    { title: 'iran.chabokan.net', url: 'https://iran.chabokan.net/#services', description: 'سرویس‌های چابکان' },
+                ]
+            },
+            {
+                name: 'میرور Composer',
+                icon: '🎼',
+                links: [
+                    { title: 'megan.ir/hub/composer', url: 'https://megan.ir/hub/composer', description: 'میرور Composer مگان' },
+                    { title: 'runflare.com/composer', url: 'https://runflare.com/mirrors/composer-mirror/', description: 'میرور Composer ران‌فلر' },
+                ]
+            },
+            {
+                name: 'DNS و تنظیمات',
+                icon: '🔧',
+                links: [
+                    { title: 'thealibigdeli.ir/dns-servers', url: 'https://thealibigdeli.ir/dns-servers', description: 'سرورهای DNS داخلی' },
+                    { title: 'thealibigdeli.ir/alternative', url: 'https://thealibigdeli.ir/alternative-services-and-solutions', description: 'سرویس‌های جایگزین' },
+                    { title: 'thealibigdeli.ir/software-bank', url: 'https://thealibigdeli.ir/software-bank', description: 'بانک نرم‌افزار' },
+                    { title: 'thealibigdeli.ir/os-bank', url: 'https://thealibigdeli.ir/os-bank', description: 'بانک سیستم‌عامل‌ها' },
+                ]
+            },
+            {
+                name: 'داکیومنت‌های آفلاین',
+                icon: '📚',
+                links: [
+                    { title: 'thealibigdeli.ir/official-docs', url: 'https://thealibigdeli.ir/official-docs/', description: 'مستندات رسمی', badge: '🔥', badgeClass: '' },
+                    { title: 'git.ir/offline-docs', url: 'https://git.ir/article/offline-docs/', description: 'مستندات آفلاین', badge: '🔥', badgeClass: '' },
+                    { title: 'git.ir/w3schools-docs', url: 'https://git.ir/article/w3schools-docs/', description: 'مستندات W3Schools' },
+                    { title: 'git.ir/numpy-docs', url: 'https://git.ir/article/numpy-docs/', description: 'مستندات NumPy' },
+                    { title: 'git.ir/django-docs', url: 'https://git.ir/article/django-docs/', description: 'مستندات Django' },
+                    { title: 'git.ir/python-docs', url: 'https://git.ir/article/python-docs/', description: 'مستندات Python' },
+                    { title: 'docs.parchlinux.com', url: 'https://docs.parchlinux.com/', description: 'مستندات Parch Linux' },
+                ]
+            },
+            {
+                name: 'ابزارهای توسعه',
+                icon: '🛠️',
+                links: [
+                    { title: 'thealibigdeli.ir/vscode-extensions', url: 'https://thealibigdeli.ir/vscode-extensions', description: 'افزونه‌های VSCode' },
+                    { title: 'thealibigdeli.ir/ubuntu-solutions', url: 'https://thealibigdeli.ir/ubuntu-solutions', description: 'راه‌حل‌های اوبونتو' },
+                ]
+            },
+            {
+                name: 'آموزش',
+                icon: '🎓',
+                links: [
+                    { title: 'roocket.ir', url: 'https://roocket.ir/', description: 'آموزش برنامه‌نویسی' },
+                ]
+            },
+            {
+                name: 'استقرار پروژه',
+                icon: '🚀',
+                links: [
+                    { title: 'chabokan.net', url: 'https://chabokan.net/', description: 'پلتفرم ابری چابکان' },
+                    { title: 'hamravesh.com', url: 'https://hamravesh.com/', description: 'همراه‌ویش - خدمات ابری' },
+                    { title: 'runflare.com', url: 'https://runflare.com/', description: 'ران‌فلر - پلتفرم توسعه' },
+                    { title: 'pachim.sh', url: 'https://pachim.sh/', description: 'پاچیم - استقرار پروژه' },
+                ]
+            },
+            {
+                name: 'مانیتورینگ',
+                icon: '📡',
+                links: [
+                    { title: 'radar.chabokan.net', url: 'https://radar.chabokan.net/', description: 'رادار چابکان' },
+                    { title: 'radar.arvancloud.ir', url: 'https://radar.arvancloud.ir/', description: 'رادار آروان' },
+                ]
+            },
+            {
+                name: 'ریپازیتوری و مقالات',
+                icon: '📚',
+                links: [
+                    { title: 'github.devneeds.ir', url: 'https://github.devneeds.ir/', description: 'مخزن گیتهاب داخلی' },
+                    { title: 'medium.devneeds.ir', url: 'https://medium.devneeds.ir/', description: 'مقالات و آموزش‌ها' },
+                ]
+            },
+            {
+                name: 'سایت‌های پرکاربرد و لینک‌ها',
+                icon: '🔗',
+                links: [
+                    { title: 'linkdooni.site', url: 'https://linkdooni.site/', description: 'مجموعه لینک‌های پرکاربرد' },
+                    { title: 'digiato.com/training', url: 'https://digiato.com/training/most-used-iranian-sites', description: 'سایت‌های ایرانی پرکاربرد' },
+                    { title: 'zoomit.ir/websites', url: 'https://www.zoomit.ir/websites/342552-websites-directory-internet-shutdown', description: 'دایرکتوری سایت‌های مفید' },
+                ]
+            },
+            {
+                name: 'افزونه‌ها و جعبه‌ابزار',
+                icon: '🧰',
+                links: [
+                    { title: 'dastyar.io', url: 'https://dastyar.io/', description: 'ابزارهای آنلاین و آفلاین' },
+                    { title: 'widgetify.ir', url: 'https://app.widgetify.ir/', description: 'ابزارک‌های کاربردی' },
+                ]
+            },
+            {
+                name: 'جلسات آنلاین',
+                icon: '📹',
+                links: [
+                    { title: 'alocom.co', url: 'https://alocom.co/', description: 'پلتفرم جلسات آنلاین' },
+                ]
+            },
+            {
+                name: 'ابزارهای عمومی',
+                icon: '🛠️',
+                links: [
+                    { title: 'files.ir', url: 'https://files.ir/', description: 'فضای آپلود فایل' },
+                    { title: 'neshan.org/maps', url: 'https://neshan.org/maps', description: 'نقشه و مسیریابی نشان' },
+                    { title: 'chmail.ir', url: 'https://www.chmail.ir/', description: 'رایانامه چاپار' },
+                ]
+            },
+            {
+                name: 'شبکه‌های اجتماعی',
+                icon: '👥',
+                links: [
+                    { title: 'wisgoon.com', url: 'https://wisgoon.com/', description: 'شبکه اجتماعی ویسگون', badge: '🔥', badgeClass: '' },
+                    { title: 'rubika.ir', url: 'https://m.rubika.ir/', description: 'پیام‌رسان روبیکا' },
+                    { title: 'web.bale.ai', url: 'https://web.bale.ai', description: 'پیام‌رسان بله' },
+                ]
+            },
+            {
+                name: 'سرگرمی',
+                icon: '🎮',
+                links: [
+                    { title: 'ememay.ir', url: 'https://ememay.ir/blog-tag/best-songs/', description: 'مجموعه آهنگ‌های برتر' },
+                    { title: 'downloadha.com', url: 'https://www.downloadha.com/tag/%D8%A8%D8%A7%D8%B2%DB%8C-aaa/', description: 'دانلود بازی‌های AAA' },
+                ]
+            },
+        ];
+
+        // متغیرهای وضعیت
+        let activeCategory = null;
+        let searchQuery = '';
+
+        // المان‌ها
+        const filtersContainer = document.getElementById('filters');
+        const linksContainer = document.getElementById('linksContainer');
+        const searchInput = document.getElementById('searchInput');
+        const noResults = document.getElementById('noResults');
+
+        // ساخت دکمه‌های فیلتر
+        function renderFilters() {
+            categories.forEach(cat => {
+                const btn = document.createElement('button');
+                btn.className = 'filter-btn';
+                btn.dataset.category = cat.name;
+                btn.textContent = cat.icon + ' ' + cat.name;
+                filtersContainer.appendChild(btn);
+            });
+
+            // رویداد کلیک
+            filtersContainer.addEventListener('click', (e) => {
+                if (e.target.classList.contains('filter-btn')) {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    e.target.classList.add('active');
+                    activeCategory = e.target.dataset.category || null;
+                    renderLinks();
+                }
+            });
+        }
+
+        // ساخت کارت لینک
+        function createLinkCard(link) {
+            const card = document.createElement('a');
+            card.href = link.url;
+            card.target = '_blank';
+            card.className = 'link-card';
+            
+            let badgeHtml = '';
+            if (link.badge) {
+                badgeHtml = `<span class="link-badge">${link.badge}</span>`;
+            }
+
+            card.innerHTML = `
+                <div class="link-icon">
+                    <i class="fas fa-link"></i>
+                </div>
+                <div class="link-info">
+                    <div class="link-title">${link.title}</div>
+                    <div class="link-desc">${link.description}</div>
+                </div>
+                ${badgeHtml}
+            `;
+
+            return card;
+        }
+
+        // رندر لینک‌ها
+        function renderLinks() {
+            linksContainer.innerHTML = '';
+            let hasResults = false;
+
+            let filteredCategories = categories;
+
+            // فیلتر دسته‌بندی
+            if (activeCategory) {
+                filteredCategories = filteredCategories.filter(c => c.name === activeCategory);
+            }
+
+            // فیلتر جستجو
+            if (searchQuery) {
+                const search = searchQuery.toLowerCase();
+                filteredCategories = filteredCategories.map(cat => ({
+                    ...cat,
+                    links: cat.links.filter(link => 
+                        link.title.toLowerCase().includes(search) ||
+                        link.description.toLowerCase().includes(search)
+                    )
+                })).filter(cat => cat.links.length > 0);
+            }
+
+            // ساخت HTML
+            filteredCategories.forEach(cat => {
+                if (cat.links.length === 0) return;
+                hasResults = true;
+
+                const section = document.createElement('section');
+                section.className = 'category';
+
+                const title = document.createElement('h2');
+                title.className = 'category-title';
+                title.innerHTML = `${cat.icon} ${cat.name} <span class="category-count">(${cat.links.length})</span>`;
+                section.appendChild(title);
+
+                const grid = document.createElement('div');
+                grid.className = 'links-grid';
+
+                cat.links.forEach(link => {
+                    grid.appendChild(createLinkCard(link));
+                });
+
+                section.appendChild(grid);
+                linksContainer.appendChild(section);
+            });
+
+            // نمایش پیام بدون نتیجه
+            noResults.style.display = hasResults ? 'none' : 'block';
+        }
+
+        // رویداد جستجو
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderLinks();
+        });
+
+        // اجرای اولیه
+        renderFilters();
+        renderLinks();
+    </script>
+</body>
+</html>
