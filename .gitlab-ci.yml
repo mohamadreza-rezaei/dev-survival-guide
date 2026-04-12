@@ -1,0 +1,9 @@
+pages:
+  script:
+    - mkdir -p public
+    - cp src/index.html public/
+  artifacts:
+    paths:
+      - public/
+  only:
+    - main
