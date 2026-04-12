@@ -348,10 +348,27 @@
         // داده‌ها - همون ساختار قبلی
         const categories = [
             {
+                name: 'لینکدونی',
+                icon: '🔗',
+                links: [
+                    { title: 'linkdooni.site', url: 'https://linkdooni.site/', description: 'مجموعه لینک‌های پرکاربرد', badge: '⭐', badgeClass: '' },
+                    { title: 'digiato.com/training', url: 'https://digiato.com/training/most-used-iranian-sites', description: 'معرفی سایت‌های ایرانی پرکاربرد' },
+                    { title: 'zoomit.ir/websites', url: 'https://www.zoomit.ir/websites/342552-websites-directory-internet-shutdown', description: 'دایرکتوری سایت‌های مفید' },
+                ]
+            },
+            {
+                name: 'افزونه‌ها و جعبه‌ابزار',
+                icon: '🧰',
+                links: [
+                    { title: 'dastyar.io', url: 'https://dastyar.io/', description: 'ابزارهای آنلاین و آفلاین', badge: '⭐', badgeClass: '' },
+                    { title: 'widgetify.ir', url: 'https://app.widgetify.ir/', description: 'ابزارک‌های کاربردی' },
+                ]
+            },
+            {
                 name: 'موتورهای جستجو',
                 icon: '🔍',
                 links: [
-                    { title: 'search.bertina.ir', url: 'https://search.bertina.ir/', description: 'موتور جستجوی داخلی', badge: '🔥', badgeClass: '' },
+                    { title: 'search.bertina.ir', url: 'https://search.bertina.ir/', description: 'موتور جستجوی داخلی', badge: '⭐', badgeClass: '' },
                     { title: 'gerdoo.me', url: 'https://gerdoo.me/', description: 'موتور جستجوی فارسی' },
                     { title: 'zarebin.ir', url: 'https://zarebin.ir/', description: 'موتور جستجوی زربین' },
                 ]
@@ -360,54 +377,75 @@
                 name: 'هوش مصنوعی',
                 icon: '🤖',
                 links: [
-                    { title: 'chat.boofai.com', url: 'https://chat.boofai.com/', description: 'هوش مصنوعی فارسی', badge: '🔥', badgeClass: '' },
+                    { title: 'chat.boofai.com', url: 'https://chat.boofai.com/', description: 'هوش مصنوعی فارسی', badge: '⭐', badgeClass: '' },
                     { title: 'llm.bertina.ir', url: 'https://llm.bertina.ir/', description: 'هوش مصنوعی برتینا' },
-                    { title: 'llm.targoman.ir', url: 'https://llm.targoman.ir/', description: 'دستیار هوشمند ترگمان' },
+                    { title: 'hooshang.ai', url: 'https://hooshang.ai/', description: 'هوش مصنوعی هوشنگ' },
+                    { title: 'avesta.gptyar.com', url: 'https://avesta.gptyar.com/', description: 'هوش مصنوعی اوستا' },
+                    { title: 'zigap.ir', url: 'https://zigap.ir/', description: 'هوش مصنوعی زیگپ' },
+                    { title: 'roboo.ir', url: 'https://roboo.ir/', description: 'هوش مصنوعی روبو' },
+                    { title: 'megagpt.io', url: 'https://megagpt.io/', description: 'هوش مصنوعی مگا' },
+                    { title: 'digimark-ai.com', url: 'https://digimark-ai.com/', description: 'پلتفرم تولید متن، عکس، صوت و ویدئو با هوش مصنوعی' },
+                    { title: 'soore.ai', url: 'https://soore.ai/', description: 'هوش مصنوعی سوره' },
+                    { title: 'chatone.irangpu.com', url: 'https://chatone.irangpu.com/', description: 'هوش مصنوعی چت وان' },
+                    { title: 'web.ivira.ai', url: 'https://web.ivira.ai/', description: 'هوش مصنوعی ویرا' },
+                    { title: 'gapgpt.app', url: 'https://gapgpt.app/', description: 'هوش مصنوعی گپ' },
                 ]
             },
             {
                 name: 'هوش مصنوعی لوکال',
                 icon: '🖥️',
                 links: [
-                    { title: 'LM Studio', url: 'https://git.ir/article/lmstudio-setup/', description: 'اجرای مدل‌های LLM محلی', badge: '🔥', badgeClass: '' },
-                    { title: 'Ollama', url: 'https://git.ir/article/ollama-setup/', description: 'اجرای مدل‌های متن‌باز' },
-                    { title: 'ComfyUI', url: 'https://git.ir/article/comfyui-offline/', description: 'تولید تصویر آفلاین' },
+                    { title: 'LM Studio', url: 'https://git.ir/article/lmstudio-setup/', description: 'اجرای مدل‌های LLM روی سیستم محلی', badge: '⭐', badgeClass: '' },
+                    { title: 'Ollama', url: 'https://git.ir/article/ollama-setup/', description: 'اجرای مدل‌های متن‌باز به صورت لوکال' },
+                    { title: 'ComfyUI', url: 'https://git.ir/article/comfyui-offline/', description: 'هوش مصنوعی تولید تصویر (آفلاین)' },
                 ]
             },
             {
                 name: 'گیت‌لب داخلی',
                 icon: '📦',
                 links: [
-                    { title: 'hamgit.ir', url: 'https://hamgit.ir/', description: 'گیت‌لب داخلی هم‌گیت', badge: '🔥', badgeClass: '' },
+                    { title: 'hamgit.ir', url: 'https://hamgit.ir/', description: 'گیت‌لب هم‌گیت', badge: '⭐🔥', badgeClass: '' },
                     { title: 'gitlab.chabokan.net', url: 'https://gitlab.chabokan.net', description: 'گیت‌لب چابکان' },
+                    { title: 'git.arvancloud.ir', url: 'https://git.arvancloud.ir/arvancloud', description: 'گیت‌لب آروان' },
+                    { title: 'gitlab.aranserver.com', url: 'https://gitlab.aranserver.com/', description: 'گیت‌لب ارن سرور' },
+                ]
+            },
+            {
+                name: 'ریپازیتوری و مقالات',
+                icon: '📚',
+                links: [
+                    { title: 'github.devneeds.ir', url: 'https://github.devneeds.ir/', description: 'مخزن گیتهاب داخلی', badge: '⭐🔥', badgeClass: '' },
+                    { title: 'medium.devneeds.ir', url: 'https://medium.devneeds.ir/', description: 'مقالات و آموزش‌ها', badge: '⭐🔥', badgeClass: '' },
                 ]
             },
             {
                 name: 'سایت‌های پرکاربرد',
                 icon: '🌐',
                 links: [
-                    { title: 'iran.chabokan.net', url: 'https://iran.chabokan.net/', description: 'مجموعه سرویس‌های چابکان', badge: '🔥', badgeClass: '' },
-                    { title: 'thealibigdeli.ir', url: 'https://thealibigdeli.ir/', description: 'راهنماها و منابع جامع', badge: '🔥', badgeClass: '' },
-                    { title: 'git.ir', url: 'https://git.ir/', description: 'آموزش‌ها و دانلودهای متن‌باز', badge: '🔥', badgeClass: '' },
+                    { title: 'iran.chabokan.net', url: 'https://iran.chabokan.net/', description: 'مجموعه سرویس‌های داخلی چابکان', badge: '⭐', badgeClass: '' },
+                    { title: 'thealibigdeli.ir', url: 'https://thealibigdeli.ir/', description: 'راهنماها و منابع جامع', badge: '⭐', badgeClass: '' },
+                    { title: 'git.ir', url: 'https://git.ir/', description: 'آموزش‌ها و دانلودهای متن‌باز', badge: '⭐', badgeClass: '' },
+                    { title: 'devneeds.ir', url: 'https://devneeds.ir', description: 'مخازن و ابزارهای توسعه‌دهندگان', badge: '⭐', badgeClass: '' },
                 ]
             },
             {
                 name: 'میرور‌ها',
                 icon: '💾',
                 links: [
-                    { title: 'thealibigdeli.ir/mirrors', url: 'https://thealibigdeli.ir/mirrors', description: 'میرور لینوکس و نرم‌افزارها', badge: '🔥', badgeClass: '' },
+                    { title: 'thealibigdeli.ir/mirrors', url: 'https://thealibigdeli.ir/mirrors', description: 'میرور لینوکس و نرم‌افزارها', badge: '⭐', badgeClass: '' },
                     { title: 'runflare.com/mirrors', url: 'https://runflare.com/mirrors/', description: 'میرور‌های نرم‌افزاری' },
                     { title: 'megan.ir/megan-hub', url: 'https://megan.ir/megan-hub', description: 'هاب مگان' },
-                    { title: 'arvancloud.ir - Docker', url: 'https://www.arvancloud.ir/fa/dev/docker', description: 'میرور Docker آروان' },
-                    { title: 'arvancloud.ir - Linux', url: 'https://www.arvancloud.ir/fa/dev/linux-repository', description: 'مخازن لینوکس آروان' },
+                    { title: 'arvancloud.ir - Docker', url: 'https://www.arvancloud.ir/fa/dev/docker', description: 'میرور Docker آروان', badge: '⭐', badgeClass: '' },
+                    { title: 'arvancloud.ir - Linux Repository', url: 'https://www.arvancloud.ir/fa/dev/linux-repository', description: 'مخازن لینوکس آروان' },
                     { title: 'liara.ir/mirrors', url: 'https://liara.ir/mirrors/', description: 'میرور‌های لیارا' },
+                    { title: 'hamravesh.com/mirrors', url: 'https://hamravesh.com/blog/container-registry-mirroring-and-caching/', description: 'راهنمای استفاده از کش‌رجیستری‌ها و میرورها', badge: '⭐', badgeClass: '' },
                 ]
             },
             {
                 name: 'میرور npm',
                 icon: '📦',
                 links: [
-                    { title: 'megan.ir/hub/npm', url: 'https://megan.ir/hub/npm', description: 'میرور npm مگان' },
+                    { title: 'megan.ir/hub/npm', url: 'https://megan.ir/hub/npm', description: 'میرور npm مگان', badge: '⭐', badgeClass: '' },
                     { title: 'runflare.com/npm', url: 'https://runflare.com/mirrors/npm-mirror/', description: 'میرور npm ران‌فلر' },
                     { title: 'iran.chabokan.net', url: 'https://iran.chabokan.net/#services', description: 'سرویس‌های چابکان' },
                 ]
@@ -416,16 +454,17 @@
                 name: 'میرور Composer',
                 icon: '🎼',
                 links: [
-                    { title: 'megan.ir/hub/composer', url: 'https://megan.ir/hub/composer', description: 'میرور Composer مگان' },
+                    { title: 'megan.ir/hub/composer', url: 'https://megan.ir/hub/composer', description: 'میرور Composer مگان', badge: '⭐', badgeClass: '' },
                     { title: 'runflare.com/composer', url: 'https://runflare.com/mirrors/composer-mirror/', description: 'میرور Composer ران‌فلر' },
+                    { title: 'iran.chabokan.net', url: 'https://iran.chabokan.net/#services', description: 'سرویس‌های چابکان' },
                 ]
             },
             {
-                name: 'DNS و تنظیمات',
+                name: 'سرویس‌ها',
                 icon: '🔧',
                 links: [
                     { title: 'thealibigdeli.ir/dns-servers', url: 'https://thealibigdeli.ir/dns-servers', description: 'سرورهای DNS داخلی' },
-                    { title: 'thealibigdeli.ir/alternative', url: 'https://thealibigdeli.ir/alternative-services-and-solutions', description: 'سرویس‌های جایگزین' },
+                    { title: 'thealibigdeli.ir/alternative', url: 'https://thealibigdeli.ir/alternative-services-and-solutions', description: 'سرویس‌ها و راه‌حل‌های جایگزین', badge: '⭐', badgeClass: '' },
                     { title: 'thealibigdeli.ir/software-bank', url: 'https://thealibigdeli.ir/software-bank', description: 'بانک نرم‌افزار' },
                     { title: 'thealibigdeli.ir/os-bank', url: 'https://thealibigdeli.ir/os-bank', description: 'بانک سیستم‌عامل‌ها' },
                 ]
@@ -434,13 +473,14 @@
                 name: 'داکیومنت‌های آفلاین',
                 icon: '📚',
                 links: [
-                    { title: 'thealibigdeli.ir/official-docs', url: 'https://thealibigdeli.ir/official-docs/', description: 'مستندات رسمی', badge: '🔥', badgeClass: '' },
-                    { title: 'git.ir/offline-docs', url: 'https://git.ir/article/offline-docs/', description: 'مستندات آفلاین', badge: '🔥', badgeClass: '' },
+                    { title: 'thealibigdeli.ir/official-docs', url: 'https://thealibigdeli.ir/official-docs/', description: 'مستندات رسمی', badge: '⭐', badgeClass: '' },
+                    { title: 'git.ir/offline-docs', url: 'https://git.ir/article/offline-docs/', description: 'مستندات آفلاین', badge: '⭐', badgeClass: '' },
                     { title: 'git.ir/w3schools-docs', url: 'https://git.ir/article/w3schools-docs/', description: 'مستندات W3Schools' },
                     { title: 'git.ir/numpy-docs', url: 'https://git.ir/article/numpy-docs/', description: 'مستندات NumPy' },
                     { title: 'git.ir/django-docs', url: 'https://git.ir/article/django-docs/', description: 'مستندات Django' },
                     { title: 'git.ir/python-docs', url: 'https://git.ir/article/python-docs/', description: 'مستندات Python' },
                     { title: 'docs.parchlinux.com', url: 'https://docs.parchlinux.com/', description: 'مستندات Parch Linux' },
+                    { title: 'Laravel 12 Docs', url: 'https://git.ir/media/uploads/2026/03/11/laravel-docs-12x.zip', description: 'مستندات لاراول ۱۲', badge: '⭐', badgeClass: '' },
                 ]
             },
             {
@@ -448,14 +488,29 @@
                 icon: '🛠️',
                 links: [
                     { title: 'thealibigdeli.ir/vscode-extensions', url: 'https://thealibigdeli.ir/vscode-extensions', description: 'افزونه‌های VSCode' },
+                    { title: 'vscode.devneeds.ir', url: 'https://vscode.devneeds.ir/', description: 'افزونه‌های VSCode', badge: '⭐🔥', badgeClass: '' },
                     { title: 'thealibigdeli.ir/ubuntu-solutions', url: 'https://thealibigdeli.ir/ubuntu-solutions', description: 'راه‌حل‌های اوبونتو' },
+                    { title: 'lib.arvancloud.ir/libraries', url: 'https://lib.arvancloud.ir/libraries', description: 'کتابخانه‌های JavaScript و CSS با CDN داخلی' },
                 ]
             },
             {
-                name: 'آموزش',
-                icon: '🎓',
+                name: 'ابزارها و سرویس‌های عمومی',
+                icon: '🛠️',
                 links: [
-                    { title: 'roocket.ir', url: 'https://roocket.ir/', description: 'آموزش برنامه‌نویسی' },
+                    { title: 'llm.targoman.ir', url: 'https://llm.targoman.ir/', description: 'دستیار هوشمند فارسی ترگمان' },
+                    { title: 'files.ir', url: 'https://files.ir/', description: 'فضای آپلود فایل' },
+                    { title: 'neshan.org/maps', url: 'https://neshan.org/maps', description: 'نقشه و مسیریابی نشان' },
+                    { title: 'chmail.ir', url: 'https://www.chmail.ir/', description: 'رایانامه چاپار' },
+                ]
+            },
+            {
+                name: 'آموزش‌ها و راهنماها',
+                icon: '📖',
+                links: [
+                    { title: 'میرور Ubuntu', url: 'https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-mirror-%D9%87%D8%A7%DB%8C-ubuntu-%D8%A8%D8%A7-%D8%A2%D8%AF%D8%B1%D8%B3-%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%AE%D9%84%DB%8C/', description: 'جایگزینی mirror های ubuntu' },
+                    { title: 'میرور PyPI', url: 'https://thealibigdeli.ir/blog/%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-pypi-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA-%D9%88-%D8%AC%D9%88%DB%8C-%D9%BE%DA%A9%DB%8C%D8%AC-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86/', description: 'جایگزین pypi برای جستجوی پکیج‌های پایتون' },
+                    { title: 'ابزارهای توسعه', url: 'https://thealibigdeli.ir/blog/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA/', description: 'ابزارهای توسعه در زمان قطعی اینترنت', badge: '⭐', badgeClass: '' },
+                    { title: 'کاربرد DNS', url: 'https://thealibigdeli.ir/blog/%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-dns-%D8%AF%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%B4%D8%A8%DA%A9%D9%87-%D9%88-%DA%AF%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D9%87%D8%A7/', description: 'کاربرد DNS در کیفیت شبکه و گذر از تحریم‌ها' },
                 ]
             },
             {
@@ -463,42 +518,10 @@
                 icon: '🚀',
                 links: [
                     { title: 'chabokan.net', url: 'https://chabokan.net/', description: 'پلتفرم ابری چابکان' },
-                    { title: 'hamravesh.com', url: 'https://hamravesh.com/', description: 'همراه‌ویش - خدمات ابری' },
+                    { title: 'hamravesh.com', url: 'https://hamravesh.com/', description: 'همروش - خدمات ابری' },
                     { title: 'runflare.com', url: 'https://runflare.com/', description: 'ران‌فلر - پلتفرم توسعه' },
-                    { title: 'pachim.sh', url: 'https://pachim.sh/', description: 'پاچیم - استقرار پروژه' },
-                ]
-            },
-            {
-                name: 'مانیتورینگ',
-                icon: '📡',
-                links: [
-                    { title: 'radar.chabokan.net', url: 'https://radar.chabokan.net/', description: 'رادار چابکان' },
-                    { title: 'radar.arvancloud.ir', url: 'https://radar.arvancloud.ir/', description: 'رادار آروان' },
-                ]
-            },
-            {
-                name: 'ریپازیتوری و مقالات',
-                icon: '📚',
-                links: [
-                    { title: 'github.devneeds.ir', url: 'https://github.devneeds.ir/', description: 'مخزن گیتهاب داخلی' },
-                    { title: 'medium.devneeds.ir', url: 'https://medium.devneeds.ir/', description: 'مقالات و آموزش‌ها' },
-                ]
-            },
-            {
-                name: 'سایت‌های پرکاربرد و لینک‌ها',
-                icon: '🔗',
-                links: [
-                    { title: 'linkdooni.site', url: 'https://linkdooni.site/', description: 'مجموعه لینک‌های پرکاربرد' },
-                    { title: 'digiato.com/training', url: 'https://digiato.com/training/most-used-iranian-sites', description: 'سایت‌های ایرانی پرکاربرد' },
-                    { title: 'zoomit.ir/websites', url: 'https://www.zoomit.ir/websites/342552-websites-directory-internet-shutdown', description: 'دایرکتوری سایت‌های مفید' },
-                ]
-            },
-            {
-                name: 'افزونه‌ها و جعبه‌ابزار',
-                icon: '🧰',
-                links: [
-                    { title: 'dastyar.io', url: 'https://dastyar.io/', description: 'ابزارهای آنلاین و آفلاین' },
-                    { title: 'widgetify.ir', url: 'https://app.widgetify.ir/', description: 'ابزارک‌های کاربردی' },
+                    { title: 'pachim.sh', url: 'https://pachim.sh/', description: 'پچیم - استقرار پروژه' },
+                    { title: 'liara.ir', url: 'https://liara.ir/', description: 'خدمات رایانش ابری لیارا' },
                 ]
             },
             {
@@ -509,29 +532,43 @@
                 ]
             },
             {
-                name: 'ابزارهای عمومی',
-                icon: '🛠️',
+                name: 'آموزش',
+                icon: '🎓',
                 links: [
-                    { title: 'files.ir', url: 'https://files.ir/', description: 'فضای آپلود فایل' },
-                    { title: 'neshan.org/maps', url: 'https://neshan.org/maps', description: 'نقشه و مسیریابی نشان' },
-                    { title: 'chmail.ir', url: 'https://www.chmail.ir/', description: 'رایانامه چاپار' },
+                    { title: 'roocket.ir', url: 'https://roocket.ir/', description: 'آموزش برنامه‌نویسی و توسعه نرم‌افزار', badge: '⭐', badgeClass: '' },
+                ]
+            },
+            {
+                name: 'مانیتورینگ و وضعیت شبکه',
+                icon: '📡',
+                links: [
+                    { title: 'radar.chabokan.net', url: 'https://radar.chabokan.net/', description: 'رادار چابکان - بررسی وضعیت سرویس‌ها' },
+                    { title: 'radar.arvancloud.ir', url: 'https://radar.arvancloud.ir/', description: 'رادار آروان - مانیتورینگ شبکه' },
                 ]
             },
             {
                 name: 'شبکه‌های اجتماعی',
                 icon: '👥',
                 links: [
-                    { title: 'wisgoon.com', url: 'https://wisgoon.com/', description: 'شبکه اجتماعی ویسگون', badge: '🔥', badgeClass: '' },
+                    { title: 'wisgoon.com', url: 'https://wisgoon.com/', description: 'شبکه اجتماعی ویسگون' },
                     { title: 'rubika.ir', url: 'https://m.rubika.ir/', description: 'پیام‌رسان روبیکا' },
                     { title: 'web.bale.ai', url: 'https://web.bale.ai', description: 'پیام‌رسان بله' },
                 ]
             },
             {
-                name: 'سرگرمی',
+                name: 'سرگرمی - موسیقی',
+                icon: '🎵',
+                links: [
+                    { title: 'ememay.ir', url: 'https://ememay.ir/blog-tag/best-songs/', description: 'مجموعه آهنگ‌های برتر', badge: '⭐', badgeClass: '' },
+                    { title: 'beatmastering.ir', url: 'https://beatmastering.ir/', description: 'رسانه بیت مسترینگ' },
+                ]
+            },
+            {
+                name: 'سرگرمی - بازی',
                 icon: '🎮',
                 links: [
-                    { title: 'ememay.ir', url: 'https://ememay.ir/blog-tag/best-songs/', description: 'مجموعه آهنگ‌های برتر' },
                     { title: 'downloadha.com', url: 'https://www.downloadha.com/tag/%D8%A8%D8%A7%D8%B2%DB%8C-aaa/', description: 'دانلود بازی‌های AAA' },
+                    { title: 'Gameup.ir', url: 'https://gameup.ir/', description: 'گیم هاب ایرانی', badge: '⭐', badgeClass: '' },
                 ]
             },
         ];
