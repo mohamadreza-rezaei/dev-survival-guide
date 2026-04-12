@@ -1,7 +1,7 @@
 pages:
   script:
     - mkdir -p public
-    - cp src/index.html public/
+    - cp public/index.html public/
   artifacts:
     paths:
       - public/
