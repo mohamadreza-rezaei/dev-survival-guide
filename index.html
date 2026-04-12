@@ -191,6 +191,7 @@
             display: grid;
             grid-template-columns: 1fr;
             gap: 1rem;
+            width: 100%; /* مطمئن میشه گرید کل عرض رو میگیره */
         }
 
         @media (min-width: 768px) {
@@ -217,6 +218,10 @@
             text-decoration: none;
             color: inherit;
             transition: all 0.3s;
+            height: auto;
+            min-height: 4.5rem; /* حداقل ارتفاع */
+            flex-direction: row;
+            flex-wrap: nowrap;
         }
 
         .link-card:hover {
@@ -245,6 +250,7 @@
         .link-info {
             flex: 1;
             min-width: 0;
+            overflow: visible; /* اجازه میده ارتفاع بیشتر بشه */
         }
 
         .link-title {
@@ -257,9 +263,10 @@
         .link-desc {
             font-size: 0.875rem;
             color: var(--text-secondary);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+            white-space: normal; /* اجازه میده متن wraps بشه */
+            overflow: visible;
+            word-break: break-word; /* کلمات طولانی رو break میکنه */
+            line-height: 1.4;
         }
 
         .link-badge {
