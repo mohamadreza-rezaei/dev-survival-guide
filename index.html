@@ -692,6 +692,28 @@
             noResults.style.display = hasResults ? 'none' : 'block';
         }
 
+        // استخراج لینک‌های داغ و ایجاد دسته‌بندی خودکار
+        function extractHotLinks() {
+            const hotLinks = [];
+
+            categories.forEach(category => {
+                category.links.forEach(link => {
+                    if (link.badge) {
+                        hotLinks.push({...link}); // کپی برای جلوگیری از تغییر اصلی
+                    }
+                });
+            });
+
+            // اضافه کردن دسته لینک‌های داغ در ابتدای آرایه
+            if (hotLinks.length > 0) {
+                categories.unshift({
+                    name: 'لینک‌های پرکاربرد',
+                    icon: '⭐',
+                    links: hotLinks
+                });
+            }
+        }
+
         // رویداد جستجو
         searchInput.addEventListener('input', (e) => {
             searchQuery = e.target.value;
@@ -699,6 +721,7 @@
         });
 
         // اجرای اولیه
+        extractHotLinks();
         renderFilters();
         renderLinks();
     </script>
