@@ -82,15 +82,10 @@
             font-weight: 700;
         }
 
+        /* جستجو */
         .search-box {
             position: relative;
-            display: none;
-        }
-
-        @media (min-width: 768px) {
-            .search-box {
-                display: block;
-            }
+            display: block;
         }
 
         .search-box input {
@@ -98,15 +93,17 @@
             border: 1px solid var(--border);
             border-radius: 0.5rem;
             padding: 0.5rem 1rem 0.5rem 2.5rem;
-            width: 16rem;
+            width: 100%;
+            max-width: 16rem;
             color: var(--text-primary);
             font-family: inherit;
-            transition: border-color 0.2s;
+            transition: all 0.3s;
         }
 
         .search-box input:focus {
             outline: none;
             border-color: var(--accent);
+            max-width: 20rem;
         }
 
         .search-box i {
@@ -115,6 +112,7 @@
             top: 50%;
             transform: translateY(-50%);
             color: var(--text-secondary);
+            pointer-events: none;
         }
 
         /* بنر توضیحات */
@@ -706,9 +704,10 @@
                 const search = searchQuery.toLowerCase();
                 filteredCategories = filteredCategories.map(cat => ({
                     ...cat,
-                    links: cat.links.filter(link => 
+                    links: cat.links.filter(link =>
                         link.title.toLowerCase().includes(search) ||
-                        link.description.toLowerCase().includes(search)
+                        link.description.toLowerCase().includes(search) ||
+                        link.url.toLowerCase().includes(search)
                     )
                 })).filter(cat => cat.links.length > 0);
             }
